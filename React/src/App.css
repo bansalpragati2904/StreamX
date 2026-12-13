@@ -1,0 +1,45 @@
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 92%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Common section spacing */
+.section {
+  width: 100%;
+  margin: 28px 0;
+}
+
+/* Common page layout */
+.page-container {
+  width: 92%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container,
+  .page-container {
+    width: 94%;
+  }
+
+  .section {
+    margin: 20px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .page-container {
+    width: 92%;
+  }
+}

@@ -1,0 +1,227 @@
+
+/* SHARED STREAMX NAVBAR */
+
+.streamx-navbar {
+    width: 100%;
+    min-height: 76px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.streamx-nav-container {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 76px;
+    margin: 0 auto;
+    padding: 12px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+/* LOGO LEFT */
+
+.streamx-logo {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.streamx-logo span {
+    color: #eaff00;
+}
+
+/* NAVIGATION EXACT CENTRE */
+
+.streamx-nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+
+    white-space: nowrap;
+}
+
+.streamx-nav-links a {
+    color: #dddddd;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.streamx-nav-links a:hover,
+.streamx-nav-links a.active {
+    color: #eaff00;
+}
+
+/* RIGHT SIDE */
+
+.streamx-right-menu {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+
+    flex-shrink: 0;
+}
+
+.streamx-right-menu a {
+    color: #dddddd;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+.streamx-right-menu a:hover,
+.streamx-right-menu a.active {
+    color: #eaff00;
+}
+
+/* SEARCH ICON */
+
+.streamx-search-btn {
+    width: 30px;
+    height: 30px;
+    padding: 3px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.streamx-search-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.streamx-search-btn:hover {
+    color: #eaff00;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .streamx-nav-container {
+        padding: 12px 3%;
+    }
+
+    .streamx-logo {
+        font-size: 23px;
+    }
+
+    .streamx-nav-links {
+        gap: 15px;
+    }
+
+    .streamx-nav-links a,
+    .streamx-right-menu a {
+        font-size: 12px;
+    }
+
+    .streamx-right-menu {
+        gap: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .streamx-nav-container {
+        min-height: auto;
+        padding: 12px 4%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .streamx-logo {
+        font-size: 23px;
+    }
+
+    .streamx-nav-links {
+        position: static;
+        transform: none;
+        order: 3;
+
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+
+        padding-top: 10px;
+        border-top: 1px solid #292929;
+    }
+
+    .streamx-right-menu {
+        margin-left: auto;
+        gap: 13px;
+    }
+
+    .streamx-nav-links a,
+    .streamx-right-menu a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .streamx-nav-links {
+        gap: 13px;
+    }
+
+    .streamx-right-menu {
+        gap: 9px;
+    }
+}
+
+.streamx-search-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.streamx-search-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: white;
+    stroke-width: 2;
+}
+
+.streamx-search-btn:hover svg {
+    stroke: #eaff00;
+}
+
+.streamx-search-btn:focus {
+    outline: none;
+}
