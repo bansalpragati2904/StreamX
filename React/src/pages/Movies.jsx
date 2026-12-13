@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import mediaData from "../data/mediaData.js";
+import mediaData from "../data/mediadata.js";
 import "../styles/content.css";
 import Navbar from "../components/Navbar";
 
